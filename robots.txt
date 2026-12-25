@@ -1,2 +1,4 @@
 User-agent: *
 Disallow: /
+
+# Keeps search engines from indexing the portfolio.
